@@ -17,6 +17,8 @@ Ships to              web · PWA · Windows · macOS · iOS · Android
 ---
 
 ## 💬 Z Chat
+**[ZChat at zchat.men](https://zchat.men)**, owned and run by Zohan (Zobro).
+
 A real-time chat platform used by a few dozen people. It started in September 2026 as a generated
 scaffold and grew into a self-hosted product. Built together with a collaborator; the server,
 domain and deploy pipeline it runs on are mine.
